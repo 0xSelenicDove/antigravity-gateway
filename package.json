@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Small HTTP API that exposes a guarded Antigravity CLI session gateway.",
+  "dependencies": {
+    "node-pty": "^1.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "check": "node --check src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
